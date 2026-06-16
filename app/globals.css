@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --csu-green: #1E4D2B;
+  --csu-gold: #C8C372;
+  --aggie-orange: #D9782D;
+  --danger: #C0392B;
+  --bg: #F5F3EE;
+  --text-primary: #1A1A18;
+  --text-muted: #59595B;
+  --border: rgba(26, 26, 24, 0.1);
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Poppins', system-ui, sans-serif;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+input {
+  background: transparent;
+}
+
+input:focus {
+  outline: none;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Hide spin buttons on number inputs */
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
